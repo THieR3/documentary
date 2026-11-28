@@ -150,5 +150,14 @@
     "credit": "Archives : FOX 26 Houston",
     "license": "extrait – citation",
     "lang": "en"
+  },
+  {
+    "id": "tedmed_crop",
+    "file": "media/sources/tedmed_crop.mp4",
+    "title": "Elizabeth Holmes à TEDMED (2014), recadré",
+    "credit": "Archives : TEDMED 2014",
+    "license": "extrait – citation",
+    "lang": "en",
+    "url": "https://www.youtube.com/watch?v=ywH-nbcCZfw"
   }
 ]

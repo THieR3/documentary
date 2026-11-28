@@ -13,7 +13,7 @@
     "captions": true,
     "grade": "cinematic",
     "style": {
-      "accent": "#C8102E",
+      "accent": "#FF4F5E",
       "text": "#F5F1E8",
       "headingFont": "PlayfairDisplay",
       "grain": 0.35,
@@ -29,233 +29,2125 @@
       "title": "Cold open",
       "segments": [
         {
+          "bite": {
+            "source": "tedmed_2014",
+            "in": 419.0,
+            "out": 433.0,
+            "volume": 1.0,
+            "subtitle": "Nous avons rendu possible des analyses de laboratoire complètes, à partir d'un minuscule échantillon, quelques gouttes de sang prélevées au bout du doigt."
+          },
+          "visual": {
+            "type": "video",
+            "source": "tedmed_crop",
+            "in": 419.0,
+            "motion": "zoom-in",
+            "grade": "archive"
+          },
+          "overlays": [
+            {
+              "type": "date",
+              "at": 0.4,
+              "dur": 3,
+              "text": "TEDMED · 2014"
+            },
+            {
+              "type": "lowerThird",
+              "at": 4.0,
+              "dur": 4,
+              "title": "Elizabeth Holmes",
+              "subtitle": "Fondatrice et PDG de Theranos"
+            }
+          ]
+        },
+        {
           "id": "n01",
-          "vo": "Deux-mille-quatorze. Elle a trente ans, elle porte un col roulé noir, et toute l'Amérique l'écoute."
+          "vo": "Deux-mille-quatorze. Elle a trente ans, elle porte un col roulé noir, et toute l'Amérique l'écoute.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 31.58,
+              "motion": "zoom-in",
+              "dur": 1.76
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 101.0,
+              "motion": "pan-left",
+              "dur": 3.14
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 300.0,
+              "motion": "zoom-in",
+              "dur": 2.65
+            }
+          ],
+          "sourceVolume": 0.1,
+          "transition": "fade"
         },
         {
           "id": "n02",
-          "vo": "Elizabeth Holmes promet de révolutionner la médecine : des centaines d'analyses, à partir d'une seule goutte de sang prélevée au bout du doigt."
+          "vo": "Elizabeth Holmes promet de révolutionner la médecine : des centaines d'analyses, à partir d'une seule goutte de sang prélevée au bout du doigt.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 69.0,
+              "motion": "zoom-in",
+              "dur": 2.93
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 61.0,
+              "motion": "drift",
+              "dur": 2.21
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 473.19,
+              "motion": "zoom-in",
+              "dur": 2.93
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n03",
-          "vo": "Sa société, Theranos, vaut neuf milliards de dollars. Elle est la plus jeune femme milliardaire à avoir fait fortune seule."
+          "vo": "Sa société, Theranos, vaut neuf milliards de dollars. Elle est la plus jeune femme milliardaire à avoir fait fortune seule.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 141.64,
+              "motion": "drift",
+              "dur": 0.84
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 142.72,
+              "motion": "zoom-in",
+              "dur": 1.39
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 9.0,
+              "motion": "zoom-in",
+              "dur": 3.12,
+              "overlays": [
+                {
+                  "type": "stat",
+                  "at": 0.2,
+                  "dur": 2.4,
+                  "value": 9,
+                  "prefix": "",
+                  "suffix": " Md$",
+                  "label": "valorisation de Theranos (2014)",
+                  "decimals": 0,
+                  "position": "center"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "cbs_2014",
+              "in": 14.0,
+              "motion": "drift",
+              "dur": 3.12
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n04",
-          "vo": "Quatre ans plus tard, face aux avocats du gendarme de la Bourse, la même femme répond aux questions avec trois mots."
+          "vo": "Quatre ans plus tard, face aux avocats du gendarme de la Bourse, la même femme répond aux questions avec trois mots.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 5.0,
+              "motion": "zoom-in",
+              "dur": 3.52,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 4.0,
+              "motion": "drift",
+              "dur": 3.52,
+              "grade": "archive"
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "nightline_depo",
+            "in": 34.4,
+            "out": 40.1,
+            "volume": 1.0,
+            "subtitle": "Je ne sais pas précisément. Je ne suis pas sûre. Je ne sais pas exactement. Je ne sais vraiment pas."
+          },
+          "visual": {
+            "type": "video",
+            "source": "nightline_depo",
+            "in": 34.4,
+            "motion": "zoom-in",
+            "grade": "archive"
+          },
+          "overlays": [
+            {
+              "type": "date",
+              "at": 0.3,
+              "dur": 3,
+              "text": "2017 · DÉPOSITION SOUS SERMENT"
+            }
+          ]
         },
         {
           "id": "n05",
-          "vo": "Comment une étudiante de dix-neuf ans a-t-elle convaincu la Silicon Valley, des généraux et d'anciens ministres, avec une machine qui n'a jamais tenu ses promesses ?"
+          "vo": "Comment une étudiante de dix-neuf ans a-t-elle convaincu la Silicon Valley, des généraux et d'anciens ministres, avec une machine qui n'a jamais tenu ses promesses ?",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 40.36,
+              "motion": "drift",
+              "dur": 2.5
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 419.0,
+              "motion": "zoom-in",
+              "dur": 6.11
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 425.35,
+              "motion": "drift",
+              "dur": 0.41
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "duration": 5,
+          "transition": "fade",
+          "visual": {
+            "type": "title",
+            "title": "Theranos",
+            "subtitle": "La goutte de sang qui valait 9 milliards",
+            "bg": {
+              "type": "video",
+              "source": "nightline_1",
+              "in": "04:53",
+              "motion": "drift"
+            }
+          }
         }
       ]
     },
     {
-      "title": "1. La prodige",
+      "title": "La prodige",
       "segments": [
         {
+          "duration": 3.6,
+          "transition": "dip",
+          "visual": {
+            "type": "chapter",
+            "number": 1,
+            "title": "La prodige",
+            "bg": {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": "04:19",
+              "motion": "drift"
+            }
+          }
+        },
+        {
           "id": "n06",
-          "vo": "Stanford, deux-mille-trois. Elizabeth Holmes a dix-neuf ans et étudie l'ingénierie chimique. Elle a une peur : les aiguilles."
+          "vo": "Stanford, deux-mille-trois. Elizabeth Holmes a dix-neuf ans et étudie l'ingénierie chimique. Elle a une peur : les aiguilles.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 246.0,
+              "motion": "drift",
+              "dur": 3.74,
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.5,
+                  "dur": 2.6,
+                  "text": "2003 · STANFORD"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 258.38,
+              "motion": "zoom-in",
+              "dur": 2.2
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 104.0,
+              "motion": "drift",
+              "dur": 3.74,
+              "grade": "archive"
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n07",
-          "vo": "Et une idée : analyser le sang sans prise de sang. Quelques gouttes, une petite cartouche, et une machine de la taille d'une imprimante."
+          "vo": "Et une idée : analyser le sang sans prise de sang. Quelques gouttes, une petite cartouche, et une machine de la taille d'une imprimante.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 465.25,
+              "motion": "zoom-in",
+              "dur": 3.5
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 307.0,
+              "motion": "drift",
+              "dur": 4.09
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 0.12,
+              "motion": "zoom-in",
+              "dur": 1.6
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n08",
-          "vo": "Elle présente son idée à une professeure de médecine de Stanford, Phyllis Gardner. Sa réponse est claire : ce qu'elle imagine est impossible."
+          "vo": "Elle présente son idée à une professeure de médecine de Stanford, Phyllis Gardner. Sa réponse est claire : ce qu'elle imagine est impossible.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 270.39,
+              "motion": "pan-right",
+              "dur": 2.46
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 293.0,
+              "motion": "drift",
+              "dur": 3.62
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 282.0,
+              "motion": "zoom-in",
+              "dur": 3.62
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n09",
-          "vo": "Elizabeth Holmes ne l'écoute pas. Elle quitte l'université et fonde sa société. Elle l'appellera Theranos, contraction de « thérapie » et de « diagnostic »."
+          "vo": "Elizabeth Holmes ne l'écoute pas. Elle quitte l'université et fonde sa société. Elle l'appellera Theranos, contraction de « thérapie » et de « diagnostic ».",
+          "shots": [
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 362.0,
+              "motion": "pan-left",
+              "dur": 3.44
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 435.0,
+              "motion": "drift",
+              "dur": 4.23,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 96.62,
+              "motion": "zoom-in",
+              "dur": 0.89
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 426.0,
+              "motion": "pan-right",
+              "dur": 3.11
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n10",
-          "vo": "Pour financer son projet, elle utilise l'argent que ses parents avaient mis de côté pour ses études. Puis elle frappe à la porte des investisseurs."
+          "vo": "Pour financer son projet, elle utilise l'argent que ses parents avaient mis de côté pour ses études. Puis elle frappe à la porte des investisseurs.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 78.0,
+              "motion": "zoom-in",
+              "dur": 2.93
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 85.97,
+              "motion": "drift",
+              "dur": 1.53
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 76.0,
+              "motion": "pan-right",
+              "dur": 4.85
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n11",
-          "vo": "Très vite, elle se construit un personnage. Le col roulé noir, comme Steve Jobs. Un regard fixe, qui semble ne jamais cligner."
+          "vo": "Très vite, elle se construit un personnage. Le col roulé noir, comme Steve Jobs. Un regard fixe, qui semble ne jamais cligner.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 122.0,
+              "motion": "drift",
+              "dur": 3.61
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 114.7,
+              "motion": "drift",
+              "dur": 1.69
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 116.64,
+              "motion": "zoom-in",
+              "dur": 2.16
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 119.04,
+              "motion": "drift",
+              "dur": 1.53
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 120.81,
+              "motion": "drift",
+              "dur": 1.65
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n12",
-          "vo": "Et une voix grave, si grave que plusieurs anciens employés affirmeront plus tard qu'elle n'était pas naturelle."
+          "vo": "Et une voix grave, si grave que plusieurs anciens employés affirmeront plus tard qu'elle n'était pas naturelle.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 22.81,
+              "motion": "drift",
+              "dur": 1.29
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 184.0,
+              "motion": "zoom-in",
+              "dur": 1.77
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 74.0,
+              "motion": "drift",
+              "dur": 1.77
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 85.0,
+              "motion": "zoom-in",
+              "dur": 1.77
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "carreyrou_cnbc",
+            "in": 431.9,
+            "out": 441.6,
+            "volume": 1.0,
+            "subtitle": "Est-ce le pull noir ? La voix grave ? Le côté Steve Jobs ? Ce sont des esprits brillants, et ils se sont tous fait avoir."
+          },
+          "visual": {
+            "type": "video",
+            "source": "carreyrou_cnbc",
+            "in": 431.9,
+            "motion": "zoom-in"
+          },
+          "overlays": [
+            {
+              "type": "lowerThird",
+              "at": 0.4,
+              "dur": 3.4,
+              "title": "Jim Cramer",
+              "subtitle": "CNBC, face à John Carreyrou (2018)"
+            }
+          ]
         },
         {
           "id": "n13",
-          "vo": "Surtout, elle sait convaincre. Autour d'elle, elle réunit un conseil d'administration hors norme."
+          "vo": "Surtout, elle sait convaincre. Autour d'elle, elle réunit un conseil d'administration hors norme.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 14.0,
+              "motion": "drift",
+              "dur": 3.79
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 443.0,
+              "motion": "zoom-in",
+              "dur": 3.79
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n14",
-          "vo": "L'ancien secrétaire d'État George Shultz. Henry Kissinger. Le général James Mattis, futur ministre de la Défense. Des légendes de la politique américaine."
+          "vo": "L'ancien secrétaire d'État George Shultz. Henry Kissinger. Le général James Mattis, futur ministre de la Défense. Des légendes de la politique américaine.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 219.0,
+              "motion": "drift",
+              "dur": 3.47
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 51.2,
+              "motion": "zoom-in",
+              "dur": 3.2
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 55.0,
+              "motion": "drift",
+              "dur": 3.1
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 367.0,
+              "motion": "zoom-in",
+              "dur": 3.47
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n15",
-          "vo": "Aucun d'eux n'est médecin. Aucun n'est biologiste. Et aucun ne pose les questions qui fâchent."
+          "vo": "Aucun d'eux n'est médecin. Aucun n'est biologiste. Et aucun ne pose les questions qui fâchent.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 448.0,
+              "motion": "drift",
+              "dur": 2.54
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 436.0,
+              "motion": "zoom-in",
+              "dur": 2.54
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 422.0,
+              "motion": "zoom-in",
+              "dur": 2.54
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n16",
-          "vo": "Pendant dix ans, Theranos travaille dans le plus grand secret. En dehors de l'entreprise, presque personne n'a vu la machine fonctionner."
+          "vo": "Pendant dix ans, Theranos travaille dans le plus grand secret. En dehors de l'entreprise, presque personne n'a vu la machine fonctionner.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 508.0,
+              "motion": "zoom-in",
+              "dur": 2.72
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 30.11,
+              "motion": "drift",
+              "dur": 3.47
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 500.82,
+              "motion": "drift",
+              "dur": 2.23
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 503.29,
+              "motion": "drift",
+              "dur": 0.54
+            }
+          ],
+          "sourceVolume": 0.1
         }
       ]
     },
     {
-      "title": "2. La licorne",
+      "title": "La licorne",
       "segments": [
         {
+          "duration": 3.6,
+          "transition": "dip",
+          "visual": {
+            "type": "chapter",
+            "number": 2,
+            "title": "La licorne",
+            "bg": {
+              "type": "video",
+              "source": "nightline_1",
+              "in": "05:43",
+              "motion": "drift"
+            }
+          }
+        },
+        {
           "id": "n17",
-          "vo": "En deux-mille-treize, Theranos sort de l'ombre. Elle signe avec Walgreens, l'une des plus grandes chaînes de pharmacies des États-Unis."
+          "vo": "En deux-mille-treize, Theranos sort de l'ombre. Elle signe avec Walgreens, l'une des plus grandes chaînes de pharmacies des États-Unis.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 342.0,
+              "motion": "drift",
+              "dur": 3.12,
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.5,
+                  "dur": 2.52,
+                  "text": "2013 · ARIZONA"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 336.59,
+              "motion": "pan-right",
+              "dur": 1.76
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 394.05,
+              "motion": "pan-left",
+              "dur": 0.99
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 395.28,
+              "motion": "drift",
+              "dur": 2.87
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n18",
-          "vo": "Dans une quarantaine de magasins en Arizona, n'importe qui peut désormais faire une analyse de sang Theranos. Moins chère. Plus rapide. Sans aiguille."
+          "vo": "Dans une quarantaine de magasins en Arizona, n'importe qui peut désormais faire une analyse de sang Theranos. Moins chère. Plus rapide. Sans aiguille.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 338.59,
+              "motion": "drift",
+              "dur": 1.43
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 71.0,
+              "motion": "drift",
+              "dur": 6.5
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 514.0,
+              "motion": "zoom-in",
+              "dur": 3.93
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "theranos_ad",
+            "in": 3.0,
+            "out": 12.5,
+            "volume": 1.0,
+            "subtitle": "Qu'est-ce qui ne va pas avec la médecine moderne ? Les gens ne savent même pas qu'ils ont un droit humain fondamental…"
+          },
+          "visual": {
+            "type": "video",
+            "source": "theranos_ad",
+            "in": 3.0,
+            "motion": "drift"
+          },
+          "overlays": [
+            {
+              "type": "lowerThird",
+              "at": 0.4,
+              "dur": 3,
+              "title": "Publicité Theranos",
+              "subtitle": "vers 2014"
+            }
+          ]
         },
         {
           "id": "n19",
-          "vo": "La machine s'appelle l'Edison. Le sang est recueilli dans un minuscule tube, le « nanotainer ». Officiellement, plus de deux cents analyses sont possibles."
+          "vo": "La machine s'appelle l'Edison. Le sang est recueilli dans un minuscule tube, le « nanotainer ». Officiellement, plus de deux cents analyses sont possibles.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 141.0,
+              "motion": "zoom-in",
+              "dur": 2.23
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 73.0,
+              "motion": "drift",
+              "dur": 2.23
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 12.01,
+              "motion": "zoom-in",
+              "dur": 2.23
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 76.07,
+              "motion": "zoom-in",
+              "dur": 2.23
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 61.0,
+              "motion": "drift",
+              "dur": 2.23
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n20",
-          "vo": "Les investisseurs se bousculent. Des milliardaires, des familles fortunées, des fonds. Plus de sept cents millions de dollars sont levés."
+          "vo": "Les investisseurs se bousculent. Des milliardaires, des familles fortunées, des fonds. Plus de sept cents millions de dollars sont levés.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 28.0,
+              "motion": "drift",
+              "dur": 4.97
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 265.0,
+              "motion": "zoom-in",
+              "dur": 4.97,
+              "overlays": [
+                {
+                  "type": "stat",
+                  "at": 0.2,
+                  "dur": 3.4,
+                  "value": 700,
+                  "prefix": "+ ",
+                  "suffix": " M$",
+                  "label": "levés auprès des investisseurs",
+                  "decimals": 0,
+                  "position": "center"
+                }
+              ]
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n21",
-          "vo": "Parmi eux, le magnat des médias Rupert Murdoch, la famille Walton, propriétaire de Walmart, ou encore la famille DeVos. Aucun grand fonds spécialisé dans la santé."
+          "vo": "Parmi eux, le magnat des médias Rupert Murdoch, la famille Walton, propriétaire de Walmart, ou encore la famille DeVos. Aucun grand fonds spécialisé dans la santé.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 0.12,
+              "motion": "drift",
+              "dur": 1.36
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 243.26,
+              "motion": "zoom-in",
+              "dur": 1.53
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 176.0,
+              "motion": "drift",
+              "dur": 4.48
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 132.0,
+              "motion": "zoom-in",
+              "dur": 4.48
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n22",
-          "vo": "En deux-mille-quatorze, Theranos est valorisée neuf milliards de dollars. Elizabeth Holmes, qui en détient environ la moitié, fait la couverture des magazines économiques."
+          "vo": "En deux-mille-quatorze, Theranos est valorisée neuf milliards de dollars. Elizabeth Holmes, qui en détient environ la moitié, fait la couverture des magazines économiques.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 245.03,
+              "motion": "drift",
+              "dur": 1.26
+            },
+            {
+              "type": "video",
+              "source": "cbs_2014",
+              "in": 75.0,
+              "motion": "drift",
+              "dur": 3.35
+            },
+            {
+              "type": "video",
+              "source": "cbs_2014",
+              "in": 113.0,
+              "motion": "zoom-in",
+              "dur": 3.35
+            },
+            {
+              "type": "video",
+              "source": "cbs_2014",
+              "in": 32.0,
+              "motion": "drift",
+              "dur": 3.35
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n23",
-          "vo": "Juin deux-mille-quatorze : elle fait la une du magazine Fortune. Quelques mois plus tard, Forbes l'estime à quatre milliards et demi de dollars."
+          "vo": "Juin deux-mille-quatorze : elle fait la une du magazine Fortune. Quelques mois plus tard, Forbes l'estime à quatre milliards et demi de dollars.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 228.0,
+              "motion": "zoom-in",
+              "dur": 2.74,
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.4,
+                  "dur": 2.24,
+                  "text": "JUIN 2014"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 235.0,
+              "motion": "drift",
+              "dur": 3.34
+            },
+            {
+              "type": "video",
+              "source": "cbs_2014",
+              "in": 17.17,
+              "motion": "zoom-in",
+              "dur": 3.34
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n24",
-          "vo": "Elle enchaîne les plateaux, les conférences, les prix. On la compare à Steve Jobs, à Bill Gates. Elle devient le visage de la Silicon Valley."
+          "vo": "Elle enchaîne les plateaux, les conférences, les prix. On la compare à Steve Jobs, à Bill Gates. Elle devient le visage de la Silicon Valley.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 46.0,
+              "motion": "drift",
+              "dur": 2.97
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 52.0,
+              "motion": "zoom-in",
+              "dur": 2.97
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 56.21,
+              "motion": "drift",
+              "dur": 1.93
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 12.17,
+              "motion": "zoom-in",
+              "dur": 2.97
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n25",
-          "vo": "Mais à Palo Alto, derrière les portes du laboratoire, la réalité est très différente."
+          "vo": "Mais à Palo Alto, derrière les portes du laboratoire, la réalité est très différente.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 297.82,
+              "motion": "drift",
+              "dur": 1.86
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 506.29,
+              "motion": "zoom-in",
+              "dur": 3.06
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 61.83,
+              "motion": "zoom-in",
+              "dur": 1.45
+            }
+          ],
+          "sourceVolume": 0.1
         }
       ]
     },
     {
-      "title": "3. Le mensonge",
+      "title": "Le mensonge",
       "segments": [
         {
+          "duration": 3.6,
+          "transition": "dip",
+          "visual": {
+            "type": "chapter",
+            "number": 3,
+            "title": "Le mensonge",
+            "bg": {
+              "type": "video",
+              "source": "nightline_1",
+              "in": "08:29",
+              "motion": "drift"
+            }
+          }
+        },
+        {
           "id": "n26",
-          "vo": "L'Edison ne tient pas ses promesses. Selon le gendarme américain de la Bourse, la machine maison ne réalise qu'une douzaine d'analyses, sur plus de deux cents proposées aux patients."
+          "vo": "L'Edison ne tient pas ses promesses. Selon le gendarme américain de la Bourse, la machine maison ne réalise qu'une douzaine d'analyses, sur plus de deux cents proposées aux patients.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 80.0,
+              "motion": "drift",
+              "dur": 4.09,
+              "overlays": [
+                {
+                  "type": "stat",
+                  "at": 0.4,
+                  "dur": 3.2,
+                  "value": 12,
+                  "prefix": "≈ ",
+                  "suffix": "",
+                  "label": "analyses faites par l'Edison, sur plus de 200 proposées",
+                  "decimals": 0,
+                  "position": "center"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 134.8,
+              "motion": "zoom-in",
+              "dur": 1.76
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 42.0,
+              "motion": "drift",
+              "dur": 5.51
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n27",
-          "vo": "Pour tout le reste, Theranos utilise en secret des machines du commerce, achetées à d'autres fabricants et modifiées pour travailler avec quelques gouttes de sang."
+          "vo": "Pour tout le reste, Theranos utilise en secret des machines du commerce, achetées à d'autres fabricants et modifiées pour travailler avec quelques gouttes de sang.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 137.0,
+              "motion": "drift",
+              "dur": 2.68
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 494.75,
+              "motion": "drift",
+              "dur": 1.16
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 496.15,
+              "motion": "zoom-in",
+              "dur": 2.43
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 63.98,
+              "motion": "drift",
+              "dur": 2.68
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n28",
-          "vo": "Diluer un si petit échantillon dégrade les mesures. Les résultats sont souvent faux. Des patients reçoivent des analyses erronées."
+          "vo": "Diluer un si petit échantillon dégrade les mesures. Les résultats sont souvent faux. Des patients reçoivent des analyses erronées.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 615.53,
+              "motion": "zoom-in",
+              "dur": 2.25
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 378.03,
+              "motion": "drift",
+              "dur": 2.25
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 356.08,
+              "motion": "zoom-in",
+              "dur": 1.19
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 63.28,
+              "motion": "drift",
+              "dur": 1.49
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 87.0,
+              "motion": "zoom-in",
+              "dur": 2.25
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n29",
-          "vo": "Dans le laboratoire, deux jeunes employés comprennent ce qui se passe. Erika Cheung, tout juste diplômée de Berkeley, contrôle la qualité des tests."
+          "vo": "Dans le laboratoire, deux jeunes employés comprennent ce qui se passe. Erika Cheung, tout juste diplômée de Berkeley, contrôle la qualité des tests.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 315.24,
+              "motion": "drift",
+              "dur": 2.2
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 322.78,
+              "motion": "zoom-in",
+              "dur": 1.79
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 305.02,
+              "motion": "drift",
+              "dur": 1.86
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 319.0,
+              "motion": "drift",
+              "dur": 4.7,
+              "overlays": [
+                {
+                  "type": "lowerThird",
+                  "at": 0.2,
+                  "dur": 3.2,
+                  "title": "Erika Cheung",
+                  "subtitle": "Ancienne employée du laboratoire Theranos"
+                }
+              ]
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "cheung_ted",
+            "in": 475.0,
+            "out": 494.9,
+            "volume": 1.0,
+            "subtitle": "Dans le labo, on voit beaucoup de variabilité, le taux de précision ne semble pas bon. Je ne me sens pas à l'aise de tester des patients. Et on m'a répondu : tu ne sais pas de quoi tu parles. Fais ce pour quoi je te paie, et traite les échantillons des patients."
+          },
+          "visual": {
+            "type": "video",
+            "source": "cheung_ted",
+            "in": 475.0,
+            "motion": "zoom-in"
+          },
+          "overlays": [
+            {
+              "type": "date",
+              "at": 0.3,
+              "dur": 2.6,
+              "text": "ERIKA CHEUNG · TED"
+            }
+          ]
         },
         {
           "id": "n30",
-          "vo": "Et Tyler Shultz. Il a vingt-trois ans, et il est le petit-fils de George Shultz, l'un des administrateurs de la société."
+          "vo": "Et Tyler Shultz. Il a vingt-trois ans, et il est le petit-fils de George Shultz, l'un des administrateurs de la société.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 525.0,
+              "motion": "drift",
+              "dur": 2.24,
+              "overlays": [
+                {
+                  "type": "lowerThird",
+                  "at": 0.2,
+                  "dur": 1.94,
+                  "title": "Tyler Shultz",
+                  "subtitle": "Ancien employé, petit-fils de George Shultz"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 455.0,
+              "motion": "zoom-in",
+              "dur": 2.24,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 535.0,
+              "motion": "zoom-in",
+              "dur": 2.24,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 602.62,
+              "motion": "drift",
+              "dur": 2.0
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "shultz_cbs",
+            "in": 106.0,
+            "out": 126.1,
+            "volume": 1.0,
+            "subtitle": "Elle savait qu'elle mentait, parce qu'elle a construit toute une toile de mensonges dont elle n'aurait pas eu besoin si elle y croyait. Par exemple, elle disait à des investisseurs que le chiffre d'affaires était de 100 millions de dollars. En réalité, c'était 100 000."
+          },
+          "visual": {
+            "type": "video",
+            "source": "shultz_cbs",
+            "in": 106.0,
+            "motion": "zoom-in"
+          }
         },
         {
           "id": "n31",
-          "vo": "Quand ils alertent la direction, ils se heurtent à Ramesh « Sunny » Balwani, le numéro deux de Theranos, et le compagnon d'Elizabeth Holmes."
+          "vo": "Quand ils alertent la direction, ils se heurtent à Ramesh « Sunny » Balwani, le numéro deux de Theranos, et le compagnon d'Elizabeth Holmes.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 116.0,
+              "motion": "drift",
+              "dur": 1.2
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 194.0,
+              "motion": "zoom-in",
+              "dur": 2.0,
+              "overlays": [
+                {
+                  "type": "lowerThird",
+                  "at": 0.2,
+                  "dur": 1.7,
+                  "title": "Ramesh « Sunny » Balwani",
+                  "subtitle": "Président et numéro deux de Theranos"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 106.0,
+              "motion": "zoom-in",
+              "dur": 2.0,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 123.0,
+              "motion": "drift",
+              "dur": 2.0,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 114.73,
+              "motion": "zoom-in",
+              "dur": 2.0,
+              "grade": "archive"
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n32",
-          "vo": "Erika Cheung finit par démissionner. Elle écrira plus tard aux autorités de contrôle pour signaler ce qu'elle a vu."
+          "vo": "Erika Cheung finit par démissionner. Elle écrira plus tard aux autorités de contrôle pour signaler ce qu'elle a vu.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 327.0,
+              "motion": "drift",
+              "dur": 1.24
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 331.0,
+              "motion": "zoom-in",
+              "dur": 2.85
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 309.0,
+              "motion": "drift",
+              "dur": 2.99
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 312.23,
+              "motion": "drift",
+              "dur": 0.71
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n33",
-          "vo": "L'entreprise répond par la peur : accords de confidentialité, surveillance, et des avocats parmi les plus redoutés du pays."
+          "vo": "L'entreprise répond par la peur : accords de confidentialité, surveillance, et des avocats parmi les plus redoutés du pays.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 0.12,
+              "motion": "drift",
+              "dur": 3.03
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 9.8,
+              "motion": "zoom-in",
+              "dur": 1.53
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 12.0,
+              "motion": "drift",
+              "dur": 3.3
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 15.54,
+              "motion": "drift",
+              "dur": 0.34
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n34",
-          "vo": "Tyler Shultz quitte Theranos. Même son grand-père continue de croire Elizabeth Holmes. Alors il contacte un journaliste."
+          "vo": "Tyler Shultz quitte Theranos. Même son grand-père continue de croire Elizabeth Holmes. Alors il contacte un journaliste.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 595.0,
+              "motion": "drift",
+              "dur": 4.78,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 588.0,
+              "motion": "zoom-in",
+              "dur": 4.11,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 592.35,
+              "motion": "drift",
+              "dur": 0.42,
+              "grade": "archive"
+            }
+          ],
+          "sourceVolume": 0.1
         }
       ]
     },
     {
-      "title": "4. La chute",
+      "title": "La chute",
       "segments": [
         {
+          "duration": 3.6,
+          "transition": "dip",
+          "visual": {
+            "type": "chapter",
+            "number": 4,
+            "title": "La chute",
+            "bg": {
+              "type": "video",
+              "source": "nightline_1",
+              "in": "10:46",
+              "motion": "drift"
+            }
+          }
+        },
+        {
           "id": "n35",
-          "vo": "Il s'appelle John Carreyrou, et il travaille au Wall Street Journal. Pendant des mois, il recoupe les témoignages d'anciens employés."
+          "vo": "Il s'appelle John Carreyrou, et il travaille au Wall Street Journal. Pendant des mois, il recoupe les témoignages d'anciens employés.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 581.0,
+              "motion": "drift",
+              "dur": 2.56
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 129.0,
+              "motion": "zoom-in",
+              "dur": 3.14
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 99.0,
+              "motion": "zoom-in",
+              "dur": 3.14
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n36",
-          "vo": "Theranos tente de bloquer l'enquête. Les avocats menacent ses sources. Le journal publie quand même."
+          "vo": "Theranos tente de bloquer l'enquête. Les avocats menacent ses sources. Le journal publie quand même.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 554.0,
+              "motion": "zoom-in",
+              "dur": 4.58
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 231.0,
+              "motion": "drift",
+              "dur": 3.78
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n37",
-          "vo": "Le 15 octobre deux-mille-quinze, l'article paraît : Theranos n'utilise sa propre machine que pour une petite partie de ses analyses."
+          "vo": "Le 15 octobre deux-mille-quinze, l'article paraît : Theranos n'utilise sa propre machine que pour une petite partie de ses analyses.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 645.0,
+              "motion": "zoom-in",
+              "dur": 6.5,
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.4,
+                  "dur": 2.8,
+                  "text": "15 OCTOBRE 2015"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 655.98,
+              "motion": "drift",
+              "dur": 1.82
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "carreyrou_cnbc",
+            "in": 116.7,
+            "out": 128.3,
+            "volume": 1.0,
+            "subtitle": "Au lieu d'avouer à ses investisseurs où elle en était vraiment, elle a menti. Et les mensonges sont devenus si gros, par rapport à la réalité, que c'est devenu une fraude massive."
+          },
+          "visual": {
+            "type": "video",
+            "source": "carreyrou_cnbc",
+            "in": 116.7,
+            "motion": "zoom-in"
+          },
+          "overlays": [
+            {
+              "type": "lowerThird",
+              "at": 0.4,
+              "dur": 3.6,
+              "title": "John Carreyrou",
+              "subtitle": "Journaliste, The Wall Street Journal"
+            }
+          ]
         },
         {
           "id": "n38",
-          "vo": "Elizabeth Holmes contre-attaque. Elle multiplie les interviews, et dénonce une campagne contre l'innovation."
+          "vo": "Elizabeth Holmes contre-attaque. Elle multiplie les interviews, et dénonce une campagne contre l'innovation.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 663.0,
+              "motion": "drift",
+              "dur": 3.9
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 194.5,
+              "motion": "zoom-in",
+              "dur": 3.9
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "cramer_2015",
+            "in": 97.6,
+            "out": 106.0,
+            "volume": 1.0,
+            "subtitle": "Voilà ce qui arrive quand on veut changer les choses. D'abord, on vous prend pour un fou. Puis on vous combat. Et soudain, vous changez le monde."
+          },
+          "visual": {
+            "type": "video",
+            "source": "cramer_2015",
+            "in": 97.6,
+            "motion": "zoom-in",
+            "grade": "archive"
+          },
+          "overlays": [
+            {
+              "type": "date",
+              "at": 0.3,
+              "dur": 2.8,
+              "text": "CNBC · OCTOBRE 2015"
+            }
+          ]
         },
         {
           "id": "n39",
-          "vo": "Mais cette fois, les régulateurs entrent dans le laboratoire. Et ce qu'ils y trouvent met, selon eux, des patients en danger immédiat."
+          "vo": "Mais cette fois, les régulateurs entrent dans le laboratoire. Et ce qu'ils y trouvent met, selon eux, des patients en danger immédiat.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 146.0,
+              "motion": "drift",
+              "dur": 3.16
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 267.55,
+              "motion": "zoom-in",
+              "dur": 1.19
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 277.0,
+              "motion": "drift",
+              "dur": 4.66
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n40",
-          "vo": "En juillet deux-mille-seize, l'agence fédérale qui contrôle les laboratoires sanctionne Theranos, et interdit à Elizabeth Holmes de diriger un laboratoire pendant au moins deux ans."
+          "vo": "En juillet deux-mille-seize, l'agence fédérale qui contrôle les laboratoires sanctionne Theranos, et interdit à Elizabeth Holmes de diriger un laboratoire pendant au moins deux ans.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 169.0,
+              "motion": "drift",
+              "dur": 2.97,
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.4,
+                  "dur": 2.47,
+                  "text": "JUILLET 2016"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 46.63,
+              "motion": "zoom-in",
+              "dur": 2.5
+            },
+            {
+              "type": "video",
+              "source": "cnn_lab",
+              "in": 268.99,
+              "motion": "zoom-in",
+              "dur": 1.53
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 11.1,
+              "motion": "drift",
+              "dur": 2.97
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "walgreens_cnbc",
+            "in": 0.0,
+            "out": 12.4,
+            "volume": 1.0,
+            "subtitle": "Grosse perte pour Theranos : Walgreens coupe les ponts avec la société de tests sanguins, alors que les régulateurs envisagent des sanctions."
+          },
+          "visual": {
+            "type": "video",
+            "source": "walgreens_cnbc",
+            "in": 0.0,
+            "motion": "drift",
+            "grade": "archive"
+          }
         },
         {
           "id": "n41",
-          "vo": "Walgreens rompt le partenariat. Des dizaines de milliers d'analyses sont annulées ou corrigées."
+          "vo": "Walgreens rompt le partenariat. Des dizaines de milliers d'analyses sont annulées ou corrigées.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 350.17,
+              "motion": "drift",
+              "dur": 2.3
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 352.71,
+              "motion": "drift",
+              "dur": 4.29
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n42",
-          "vo": "En quelques mois, la fortune d'Elizabeth Holmes passe de quatre milliards et demi de dollars à zéro."
+          "vo": "En quelques mois, la fortune d'Elizabeth Holmes passe de quatre milliards et demi de dollars à zéro.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 8.56,
+              "motion": "zoom-in",
+              "dur": 2.3,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 17.84,
+              "motion": "drift",
+              "dur": 1.13,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 19.21,
+              "motion": "drift",
+              "dur": 2.93,
+              "grade": "archive",
+              "overlays": [
+                {
+                  "type": "stat",
+                  "at": 0.2,
+                  "dur": 2.63,
+                  "value": 0,
+                  "prefix": "",
+                  "suffix": " $",
+                  "label": "fortune estimée en 2016, contre 4,5 Md$ en 2014",
+                  "decimals": 0,
+                  "position": "center"
+                }
+              ]
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n43",
-          "vo": "Pendant ce temps, John Carreyrou continue d'enquêter. Il publie des dizaines d'articles, puis un livre, « Bad Blood », qui devient un best-seller mondial."
+          "vo": "Pendant ce temps, John Carreyrou continue d'enquêter. Il publie des dizaines d'articles, puis un livre, « Bad Blood », qui devient un best-seller mondial.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 132.19,
+              "motion": "drift",
+              "dur": 1.62
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 583.8,
+              "motion": "zoom-in",
+              "dur": 3.76
+            },
+            {
+              "type": "video",
+              "source": "abc_dropout",
+              "in": 102.19,
+              "motion": "drift",
+              "dur": 1.26
+            },
+            {
+              "type": "video",
+              "source": "carreyrou_cnbc",
+              "in": 19.0,
+              "motion": "zoom-in",
+              "dur": 3.83
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "nightline_depo",
+            "in": 85.1,
+            "out": 100.1,
+            "volume": 1.0,
+            "subtitle": "« Theranos propose actuellement plus de 200 analyses, et bientôt plus de 1 000, sans seringue. » Cette affirmation était-elle exacte ? — En la relisant maintenant, je ne pense pas."
+          },
+          "visual": {
+            "type": "video",
+            "source": "nightline_depo",
+            "in": 85.1,
+            "motion": "zoom-in",
+            "grade": "archive"
+          }
         },
         {
           "id": "n44",
-          "vo": "En mars deux-mille-dix-huit, le gendarme de la Bourse l'accuse d'une fraude massive. À l'automne, Theranos ferme définitivement ses portes."
+          "vo": "En mars deux-mille-dix-huit, le gendarme de la Bourse l'accuse d'une fraude massive. À l'automne, Theranos ferme définitivement ses portes.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 160.08,
+              "motion": "drift",
+              "dur": 2.03,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 152.0,
+              "motion": "zoom-in",
+              "dur": 3.67,
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.2,
+                  "dur": 2.4,
+                  "text": "MARS 2018"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "nightline_depo",
+              "in": 164.0,
+              "motion": "drift",
+              "dur": 3.67
+            }
+          ],
+          "sourceVolume": 0.1
         }
       ]
     },
     {
-      "title": "Conclusion",
+      "title": "Le verdict",
       "segments": [
         {
+          "duration": 3.6,
+          "transition": "dip",
+          "visual": {
+            "type": "chapter",
+            "number": 5,
+            "title": "Le verdict",
+            "bg": {
+              "type": "video",
+              "source": "verge_edison",
+              "in": "03:20",
+              "motion": "drift"
+            }
+          }
+        },
+        {
           "id": "n45",
-          "vo": "Janvier deux-mille-vingt-deux. Après quatre mois de procès, Elizabeth Holmes est reconnue coupable d'avoir trompé ses investisseurs."
+          "vo": "Janvier deux-mille-vingt-deux. Après quatre mois de procès, Elizabeth Holmes est reconnue coupable d'avoir trompé ses investisseurs.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 199.11,
+              "motion": "drift",
+              "dur": 2.6,
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.4,
+                  "dur": 2.1,
+                  "text": "JANVIER 2022 · SAN JOSE"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 5.86,
+              "motion": "drift",
+              "dur": 2.1
+            },
+            {
+              "type": "video",
+              "source": "verdict_gma",
+              "in": 35.62,
+              "motion": "drift",
+              "dur": 1.03,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "verdict_gma",
+              "in": 36.89,
+              "motion": "drift",
+              "dur": 3.1,
+              "grade": "archive"
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n46",
-          "vo": "Les jurés retiennent quatre chefs d'accusation sur onze. Sur les accusations de fraude envers les patients, elle est acquittée."
+          "vo": "Les jurés retiennent quatre chefs d'accusation sur onze. Sur les accusations de fraude envers les patients, elle est acquittée.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 205.0,
+              "motion": "zoom-in",
+              "dur": 2.09
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 19.0,
+              "motion": "drift",
+              "dur": 2.09
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 22.0,
+              "motion": "zoom-in",
+              "dur": 2.09
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 34.15,
+              "motion": "drift",
+              "dur": 2.09
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n47",
-          "vo": "Elle est condamnée à onze ans et trois mois de prison. Sunny Balwani, jugé séparément, à près de treize ans."
+          "vo": "Elle est condamnée à onze ans et trois mois de prison. Sunny Balwani, jugé séparément, à près de treize ans.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 73.0,
+              "motion": "drift",
+              "dur": 2.86,
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.4,
+                  "dur": 2.36,
+                  "text": "NOVEMBRE 2022"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 9.93,
+              "motion": "zoom-in",
+              "dur": 1.7
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 79.0,
+              "motion": "drift",
+              "dur": 3.21
+            }
+          ],
+          "sourceVolume": 0.1
+        },
+        {
+          "bite": {
+            "source": "sentencing_wsj",
+            "in": 1.4,
+            "out": 5.4,
+            "volume": 1.0,
+            "subtitle": "Elizabeth Holmes a été condamnée aujourd'hui à onze ans et trois mois de prison."
+          },
+          "visual": {
+            "type": "video",
+            "source": "sentencing_wsj",
+            "in": 13.0,
+            "motion": "drift"
+          }
         },
         {
           "id": "n48",
-          "vo": "En mai deux-mille-vingt-trois, elle entre dans une prison fédérale à Bryan, au Texas."
+          "vo": "En mai deux-mille-vingt-trois, elle entre dans une prison fédérale à Bryan, au Texas.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "prison_fox26",
+              "in": 46.67,
+              "motion": "zoom-in",
+              "dur": 2.0,
+              "grade": "archive",
+              "overlays": [
+                {
+                  "type": "date",
+                  "at": 0.2,
+                  "dur": 1.7,
+                  "text": "MAI 2023 · BRYAN, TEXAS"
+                }
+              ]
+            },
+            {
+              "type": "video",
+              "source": "prison_fox26",
+              "in": 122.38,
+              "motion": "drift",
+              "dur": 2.0,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "prison_fox26",
+              "in": 40.0,
+              "motion": "drift",
+              "dur": 2.0,
+              "grade": "archive"
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n49",
-          "vo": "Depuis, elle a demandé à la Maison-Blanche de réduire sa peine. Sa demande est toujours en attente."
+          "vo": "Depuis, elle a demandé à la Maison-Blanche de réduire sa peine. Sa demande est toujours en attente.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "prison_fox26",
+              "in": 118.8,
+              "motion": "drift",
+              "dur": 1.43,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "prison_fox26",
+              "in": 120.47,
+              "motion": "zoom-in",
+              "dur": 1.66,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "prison_fox26",
+              "in": 78.0,
+              "motion": "zoom-in",
+              "dur": 2.19,
+              "grade": "archive"
+            },
+            {
+              "type": "video",
+              "source": "sentencing_wsj",
+              "in": 121.0,
+              "motion": "drift",
+              "dur": 2.19
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n50",
-          "vo": "Theranos promettait de changer la médecine avec une goutte de sang. Elle a surtout montré jusqu'où peut aller une belle histoire, quand personne n'ose la vérifier."
+          "vo": "Theranos promettait de changer la médecine avec une goutte de sang. Elle a surtout montré jusqu'où peut aller une belle histoire, quand personne n'ose la vérifier.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 484.37,
+              "motion": "zoom-in",
+              "dur": 1.26
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 110.06,
+              "motion": "drift",
+              "dur": 3.68
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 5.71,
+              "motion": "zoom-in",
+              "dur": 1.51
+            },
+            {
+              "type": "video",
+              "source": "verge_edison",
+              "in": 7.46,
+              "motion": "drift",
+              "dur": 3.16
+            }
+          ],
+          "sourceVolume": 0.1
         },
         {
           "id": "n51",
-          "vo": "Ceux qui ont vérifié, ce sont une jeune biologiste, un petit-fils trop honnête, et un journaliste."
+          "vo": "Ceux qui ont vérifié, ce sont une jeune biologiste, un petit-fils trop honnête, et un journaliste.",
+          "shots": [
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 330.65,
+              "motion": "drift",
+              "dur": 2.48
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 610.63,
+              "motion": "zoom-in",
+              "dur": 1.89
+            },
+            {
+              "type": "video",
+              "source": "carreyrou_cnbc",
+              "in": 299.0,
+              "motion": "drift",
+              "dur": 2.48
+            },
+            {
+              "type": "video",
+              "source": "nightline_1",
+              "in": 329.48,
+              "motion": "zoom-in",
+              "dur": 0.93
+            }
+          ],
+          "sourceVolume": 0.1,
+          "pad": 1.4
+        },
+        {
+          "duration": 2.4,
+          "transition": "fade",
+          "visual": {
+            "type": "video",
+            "source": "verge_edison",
+            "in": "00:01.3",
+            "motion": "static",
+            "letterbox": true
+          }
         }
       ]
     }
