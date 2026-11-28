@@ -129,12 +129,21 @@ def write_extras(proj: Path, props: dict) -> None:
     (out / "chapters.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
     # credits / sources for the description
     idx = load_json(proj / "build" / "sources_index.json", default={})
-    used = {s["visual"].get("src") for s in props["segments"] if s["visual"].get("type") == "video"}
+    def footage_src(vis: dict) -> str | None:
+        if vis.get("type") == "video":
+            return vis.get("src")
+        if vis.get("type") == "frame":  # framed footage (explainer style)
+            return (vis.get("inner") or {}).get("src")
+        return None
+
+    used = {footage_src(s["visual"]) for s in props["segments"]} - {None}
     cred = ["Sources et images d'archives :"]
     for v in idx.values():
         if v.get("path") in used:
-            url = v.get("resolvedUrl") or ("" if str(v.get("url", "")).startswith("ytsearch") else v.get("url", ""))
-            title = v.get("resolvedTitle") or v.get("title", v.get("id"))
+            searched = str(v.get("url", "")).startswith("ytsearch")
+            # 'page' (optional, sources.json) = human-readable page when 'url' is a direct file link
+            url = v.get("page") or v.get("resolvedUrl") or ("" if searched else v.get("url", ""))
+            title = (v.get("resolvedTitle") if searched else None) or v.get("title") or v.get("resolvedTitle") or v.get("id")
             cred.append(f"- {title} — {v.get('credit', '')} ({v.get('license', 'licence à vérifier')}) {url}".rstrip())
     (out / "credits.txt").write_text("\n".join(cred) + "\n", encoding="utf-8")
 
