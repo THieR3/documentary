@@ -15,8 +15,10 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import load_json, project_dir, save_json  # noqa: E402
 
 DEFAULT_STYLE = {"accent": "#E8B04B", "text": "#F5F1E8", "headingFont": "PlayfairDisplay", "bodyFont": "Inter", "grain": 0.35, "vignette": 0.5}
-CARD_TYPES = {"title", "chapter", "quote", "map", "timeline", "color"}
-FOOTAGE_TYPES = {"video", "image"}
+CARD_TYPES = {"title", "chapter", "quote", "map", "timeline", "color", "geo", "silhouettes", "iconGrid"}
+FOOTAGE_TYPES = {"video", "image", "frame"}  # "frame" = footage shown in a frame on the dark explainer background
+# minimum share of real footage on screen, per theme
+FOOTAGE_TARGET = {"documentary": 0.70, "explainer": 0.30}
 
 
 def tsec(v) -> float:
@@ -88,6 +90,15 @@ class Builder:
             if not p.exists():
                 self.errors.append(f"{seg_id}: image not found media/{v['src']}")
             return {"type": "image", "src": v["src"], "motion": v.get("motion", "zoom-in"), "grade": v.get("grade", "none"), "fit": v.get("fit", "cover")}
+        if t == "frame":
+            inner = v.get("inner") or {}
+            res = {"type": "frame", "inner": self.resolve_visual(inner, seg_id, dur_sec, pre_roll_frames, track), "caption": v.get("caption"), "date": v.get("date")}
+            src = self.idx.get(inner.get("source", ""), {}) if inner.get("type", "video") == "video" else {}
+            if src.get("width") and src.get("height"):
+                res["aspect"] = src["width"] / src["height"]
+            elif v.get("aspect"):
+                res["aspect"] = float(v["aspect"])
+            return {k: val for k, val in res.items() if val is not None}
         out = {k: val for k, val in v.items() if k not in ("bg", "dur")}
         if v.get("bg"):
             out["bg"] = self.resolve_visual(v["bg"], seg_id, dur_sec, pre_roll_frames, track=False)
@@ -158,8 +169,9 @@ class Builder:
             tdur = min(tdur, df // 2)
             visual = self.resolve_visual(shot, f"{sid}#{k}", sdur, tdur)
             credit = None
-            if shot.get("type", "video") == "video":
-                src = self.idx.get(shot.get("source", ""), {})
+            src_id = shot.get("source") or (shot.get("inner") or {}).get("source", "")
+            if shot.get("type", "video") in ("video", "frame"):
+                src = self.idx.get(src_id, {})
                 credit = src.get("credit")
             if shot.get("type", "video") in FOOTAGE_TYPES:
                 self.footage_sec += sdur
@@ -189,9 +201,9 @@ class Builder:
             t = seg_start / self.fps
             for shot in shots:
                 sdur = tsec(shot["dur"]) if "dur" in shot else share
-                s = self.idx.get(shot.get("source", ""))
+                s = self.idx.get(shot.get("source") or (shot.get("inner") or {}).get("source", ""))
                 if s and s.get("has_audio"):
-                    self.audio["source"].append({"file": s["path"], "in": tsec(shot.get("in", 0)), "dur": sdur, "start": t, "volume": float(seg["sourceVolume"]), "bite": False})
+                    self.audio["source"].append({"file": s["path"], "in": tsec(shot.get("in", (shot.get("inner") or {}).get("in", 0))), "dur": sdur, "start": t, "volume": float(seg["sourceVolume"]), "bite": False})
                 t += sdur
 
     def build(self) -> dict:
@@ -245,8 +257,10 @@ def main() -> None:
     share = b.footage_sec / tot
     print(f"  source footage on screen: {share * 100:.0f}%   full-screen motion: {(1 - share) * 100:.0f}%")
     print(f"  narration clips: {len(b.audio['vo'])}   sound bites: {sum(1 for s in b.audio['source'] if s['bite'])}")
-    if share < 0.7:
-        b.warnings.append(f"only {share * 100:.0f}% of screen time is real footage - target >= 75% (replace some cards with source shots + overlays)")
+    theme = props["style"].get("theme", "documentary")
+    target = FOOTAGE_TARGET.get(theme, 0.70)
+    if share < target:
+        b.warnings.append(f"only {share * 100:.0f}% of screen time is real footage - target >= {target * 100:.0f}% for theme '{theme}' (replace some cards with source shots + overlays)")
     if not 600 <= total <= 900:
         b.warnings.append(f"length {total / 60:.1f} min is outside the 10-15 min target")
     for w in b.warnings:

@@ -2,7 +2,8 @@ import React from "react";
 import { AbsoluteFill, Easing, Img, interpolate, OffthreadVideo, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import type { Fit, Grade, Motion, Visual } from "../types";
 import { useStyle } from "../Documentary";
-import { bodyFont, headingFont } from "../fonts";
+import { bodyFont, headingFont, isExplainer, monoFont } from "../fonts";
+import { ExplainerBackdrop, FrameCard, GeoCard, IconGridCard, SilhouettesCard } from "./Explainer";
 
 // ---------- camera motion (Ken Burns / drift) ----------
 const motionTransform = (motion: Motion | undefined, p: number, frame: number): string => {
@@ -115,7 +116,10 @@ const Letterbox: React.FC = () => {
 };
 
 // ---------- full-screen motion cards ----------
-const Backdrop: React.FC<{ bg?: Visual; durationFrames: number; dim?: number }> = ({ bg, durationFrames, dim = 0.55 }) => (
+const Backdrop: React.FC<{ bg?: Visual; durationFrames: number; dim?: number }> = ({ bg, durationFrames, dim = 0.55 }) => {
+  const s = useStyle();
+  if (isExplainer(s) && !bg) return <ExplainerBackdrop />;
+  return (
   <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 40%, #1c1a17 0%, #070707 75%)" }}>
     {bg ? (
       <AbsoluteFill style={{ filter: "blur(6px)" }}>
@@ -124,7 +128,8 @@ const Backdrop: React.FC<{ bg?: Visual; durationFrames: number; dim?: number }> 
     ) : null}
     <AbsoluteFill style={{ background: `rgba(0,0,0,${bg ? dim : 0})` }} />
   </AbsoluteFill>
-);
+  );
+};
 
 const TitleCard: React.FC<{ title: string; subtitle?: string; bg?: Visual; durationFrames: number }> = ({ title, subtitle, bg, durationFrames }) => {
   const frame = useCurrentFrame();
@@ -182,7 +187,7 @@ const ChapterCard: React.FC<{ number: number; title: string; bg?: Visual; durati
     <AbsoluteFill>
       <Backdrop bg={bg} durationFrames={durationFrames} dim={0.65} />
       <AbsoluteFill style={{ justifyContent: "center", paddingLeft: "12%", opacity: outP }}>
-        <div style={{ fontFamily: bodyFont(s), fontWeight: 600, fontSize: 34, letterSpacing: 10, color: s.accent, opacity: p }}>
+        <div style={{ fontFamily: isExplainer(s) ? monoFont() : bodyFont(s), fontWeight: 600, fontSize: 34, letterSpacing: 10, color: s.accent, opacity: p }}>
           CHAPITRE {String(number).padStart(2, "0")}
         </div>
         <div
@@ -307,6 +312,14 @@ export const VisualLayer: React.FC<{ visual: Visual; durationFrames: number }> =
       return <MapCard src={visual.src} pins={visual.pins} durationFrames={durationFrames} />;
     case "timeline":
       return <TimelineCard events={visual.events} active={visual.active} bg={visual.bg} durationFrames={durationFrames} />;
+    case "geo":
+      return <GeoCard v={visual} durationFrames={durationFrames} />;
+    case "silhouettes":
+      return <SilhouettesCard items={visual.items} title={visual.title} date={visual.date} />;
+    case "iconGrid":
+      return <IconGridCard groups={visual.groups} per={visual.per} icon={visual.icon} title={visual.title} unit={visual.unit} fillSec={visual.fillSec} date={visual.date} durationFrames={durationFrames} />;
+    case "frame":
+      return <FrameCard inner={visual.inner} aspect={visual.aspect} caption={visual.caption} date={visual.date} durationFrames={durationFrames} />;
     default:
       return null;
   }

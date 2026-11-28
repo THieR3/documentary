@@ -29,3 +29,20 @@ Le motion doit *servir la footage*. Repères pour un film de 12 min (~120–180 
 - Plans de 2–6 s ; citations de 5–20 s ; respirations sans voix (musique + son original) de 3–6 s entre chapitres.
 - Overlays : jamais deux en même temps (sauf crédit), et pas sur les 0,5 premières secondes d'un plan.
 - Ne pas recouvrir un visage ou un texte d'origine important par un overlay : vérifier sur les stills.
+
+## Thème « explainer » (style géopolitique, cartes vectorielles)
+Quand `meta.style.theme = "explainer"`, le film est porté par les graphiques plus que par la footage. Repères pour 12 min :
+
+| élément | part de l'écran | usage |
+|---|---|---|
+| `geo` (cartes, globe) | ~35 % | chaque fois qu'un pays, une alliance, un trajet ou une vente est mentionné ; enchaîner plusieurs `camera` dans un même plan plutôt que couper |
+| `silhouettes`, `iconGrid` | ~15-20 % | comparer des appareils ; rendre un chiffre physique (« 208 avions ») |
+| `frame` + `video` | ~30-40 % | archives et vidéos amateurs ; `frame` pour le vertical et le 4:3 |
+| présentateur (si filmé) | 0-20 % | `video` plein écran, source fournie par l'utilisateur dans `inputs/` |
+
+- `build_props.py` vise alors au moins 30 % de footage (au lieu de 70 %).
+- Couleur : le sujet en `accent` (rouge), les autres camps en `light`, le reste en gris foncé. Une seule couleur vive à l'écran.
+- Toujours une `date` sur les cartes : c'est le repère temporel du spectateur.
+- Rythme : un changement visuel toutes les 4 à 8 s (mouvement de caméra, pays qui s'allume, nouvelle étiquette).
+- Démo : `python scripts/build_props.py _demo_explainer` puis `render.py _demo_explainer --stills`. Le plan `frame` attend
+  `media/assets/vertical.jpg` : `ffmpeg -f lavfi -i gradients=size=1080x1920 -frames:v 1 projects/_demo_explainer/media/assets/vertical.jpg`.

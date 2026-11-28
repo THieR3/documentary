@@ -92,3 +92,22 @@ source**. Les `at` / `dur` des overlays sont relatifs au **début du segment**.
 - `quote` : `text`, `author` — citation en bas d'écran sur la footage.
 - `kinetic` : `lines: ["mot", "mot", "MOT FINAL"]` — phrase choc mot à mot (rare : 1–2 fois par film).
 - `credit` : ajouté automatiquement avec le `credit` de la source à chaque nouveau passage d'une source.
+
+## Style « explicatif » (cartes vectorielles, fond sombre)
+
+Activer avec `meta.style.theme = "explainer"` (fond anthracite, police mono, date avec barre rouge). Réglages conseillés :
+`"style": { "theme": "explainer", "accent": "#C8202F", "text": "#ECECEC", "headingFont": "Inter", "grain": 0.25, "vignette": 0.3 }`.
+Les temps (`at`, `dur`) à l'intérieur de ces visuels sont en **secondes depuis le début du plan**. Exemple complet :
+`projects/_demo_explainer/timeline.json`.
+
+- `geo` : carte vectorielle (Natural Earth 1:50m, domaine public).
+  - `projection` : `flat` (Mercator, défaut) ou `globe` (globe qui tourne).
+  - `camera: [{at, center: [lon, lat], zoom}]` : images clés ; le mouvement dure 2,2 s et **se termine** à `at`. `zoom` 1 = monde entier (flat) ; 4-6 = un pays européen.
+  - `regions: [{countries: ["France", "Inde"], color?, at?, mainland?}]` : pays colorés. `color` : `accent` (défaut), `light` (gris clair), `dark`, ou un code hexa. Noms en anglais (comme Natural Earth : `United States of America`, `Czechia`, `South Korea`, `Bosnia and Herz.`) ou en français pour les pays courants (`Inde`, `Égypte`, `Émirats arabes unis`, `UAE`, `USA`…). `mainland` (défaut `true`) retire les territoires lointains (Guyane, Réunion…).
+  - `labels: [{pos: [lon, lat], text, at?, accent?, pulse?}]` : étiquettes de villes.
+  - `routes: [{from: [lon, lat], to: [lon, lat], at?, dur?, icon?: "plane"|"ship"|"none", color?}]` : trajet en pointillés (grand cercle), avec une icône qui avance.
+  - `ticks: [{label: "2015", at}]` : frise d'années en bas, qui s'allume au fil du temps.
+  - `legend: [{color, text}]`, `date` : légende en bas à droite, date en haut à gauche.
+- `silhouettes` : `items: [{model, label?, sub?, year?, at?, color?}]`, `title`, `date`. Silhouettes vues de dessus, simplifiées, **à l'échelle réelle** les unes par rapport aux autres. `model` : `rafale`, `eurofighter`/`typhoon`, `gripen`, `j10`, `j20`, `mirage2000`, `f35`, `f22`, `f16`, `f15`, `su35`, `mig21`.
+- `iconGrid` : `groups: [{value, label, color?}]`, `per` (unités par icône, défaut 1), `unit`, `icon` (`plane`, `square`, `person`), `title`, `fillSec` (durée de remplissage, défaut 2,5 s), `date`. Compteur animé + grille d'icônes.
+- `frame` : `inner` (un visuel `video` ou `image`), `caption`, `date`, `aspect` (auto pour une source vidéo). La footage est encadrée sur le fond sombre (idéal pour les vidéos verticales et les archives 4:3). Compte comme de la footage.

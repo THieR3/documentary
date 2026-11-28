@@ -74,6 +74,7 @@ Vérifier les faits (dates, chiffres, noms) par recherche web ; ne rien inventer
 ## 4. Monter : `timeline.json`
 
 Schéma complet et exemples : `references/timeline.md`. Catalogue des effets : `references/motion.md`.
+Style « explicatif » (cartes vectorielles sur fond sombre, globe, silhouettes d'avions, grilles d'icônes, footage encadrée) : `meta.style.theme = "explainer"`, voir la fin de `references/timeline.md` et de `references/motion.md`. Le projet `rafale` utilise ce style (`projects/rafale/style.md`).
 Règles de montage :
 - un segment = un paragraphe de voix off (1–3 phrases) **ou** une citation (`bite`) ;
 - sur un paragraphe, couper entre plusieurs plans (`shots`, 2–6 s chacun) — ne jamais rester > 8 s sur un plan ;

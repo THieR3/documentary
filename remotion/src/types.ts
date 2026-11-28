@@ -34,7 +34,32 @@ export type Visual =
   | { type: "chapter"; number: number; title: string; bg?: Visual }
   | { type: "quote"; text: string; author?: string; bg?: Visual }
   | { type: "map"; src: string; pins: MapPin[]; bg?: undefined }
-  | { type: "timeline"; events: TimelineEvent[]; active?: number; bg?: Visual };
+  | { type: "timeline"; events: TimelineEvent[]; active?: number; bg?: Visual }
+  // ---- "explainer" style (dark vector graphics). Times (at, dur) are in SECONDS from the start of the shot. ----
+  | GeoVisual
+  | { type: "silhouettes"; items: SilhouetteItem[]; title?: string; date?: string }
+  | { type: "iconGrid"; groups: IconGroup[]; per?: number; icon?: "plane" | "square" | "person"; title?: string; unit?: string; fillSec?: number; date?: string }
+  | { type: "frame"; inner: Visual; aspect?: number; caption?: string; date?: string };
+
+export type LonLat = [number, number];
+export type CameraKey = { at?: number; center: LonLat; zoom?: number };
+export type GeoRegion = { countries: string[]; color?: string; at?: number; mainland?: boolean };
+export type GeoLabel = { pos: LonLat; text: string; at?: number; accent?: boolean; pulse?: boolean };
+export type GeoRoute = { from: LonLat; to: LonLat; at?: number; dur?: number; icon?: "plane" | "ship" | "none"; color?: string };
+export type GeoTick = { label: string; at?: number };
+export type GeoVisual = {
+  type: "geo";
+  projection?: "flat" | "globe";
+  camera?: CameraKey[];
+  regions?: GeoRegion[];
+  labels?: GeoLabel[];
+  routes?: GeoRoute[];
+  ticks?: GeoTick[];
+  date?: string;
+  legend?: { color: string; text: string }[];
+};
+export type SilhouetteItem = { model: string; label?: string; sub?: string; year?: string; at?: number; color?: string };
+export type IconGroup = { value: number; label: string; color?: string };
 
 export type MapPin = { x: number; y: number; label: string; atFrames?: number };
 export type TimelineEvent = { year: string; label: string };
@@ -68,6 +93,7 @@ export type Style = {
   bodyFont: "Inter";
   grain: number; // 0..1
   vignette: number; // 0..1
+  theme?: "documentary" | "explainer";
 };
 
 export type DocProps = {

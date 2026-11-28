@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "title": "Démo du style explicatif",
+    "fps": 30, "width": 1920, "height": 1080,
+    "captions": false,
+    "style": { "theme": "explainer", "accent": "#C8202F", "text": "#ECECEC", "headingFont": "Inter", "grain": 0.25, "vignette": 0.3 }
+  },
+  "chapters": [
+    { "title": "Démo",
+      "segments": [
+        { "id": "title", "duration": 4, "visual": { "type": "title", "title": "POURQUOI TOUT LE MONDE VEUT LE RAFALE", "subtitle": "(sauf l'Europe)" } },
+        { "id": "europe1985", "duration": 6, "transition": "cut",
+          "visual": { "type": "geo", "date": "1985",
+            "camera": [ { "at": 0, "center": [10, 35], "zoom": 1.2 }, { "at": 2.5, "center": [5, 48], "zoom": 5 } ],
+            "regions": [ { "countries": ["Allemagne", "Royaume-Uni", "Italie", "Espagne"], "color": "light", "at": 2.6 },
+                         { "countries": ["France"], "at": 3.2 } ],
+            "labels": [ { "pos": [2.35, 48.85], "text": "Paris", "at": 3.4, "accent": true, "pulse": true } ],
+            "legend": [ { "color": "accent", "text": "Rafale" }, { "color": "light", "text": "Eurofighter" } ] } },
+        { "id": "clients", "duration": 7, "transition": "cut",
+          "visual": { "type": "geo", "date": "2015 → 2025",
+            "camera": [ { "at": 0, "center": [40, 25], "zoom": 1.6 } ],
+            "regions": [ { "countries": ["France"] },
+                         { "countries": ["Égypte"], "at": 0.6 }, { "countries": ["Qatar"], "at": 1.0 }, { "countries": ["Inde"], "at": 1.4 },
+                         { "countries": ["Grèce", "Croatie"], "at": 1.8 }, { "countries": ["Émirats arabes unis"], "at": 2.2 },
+                         { "countries": ["Indonésie"], "at": 2.6 }, { "countries": ["Serbie"], "at": 3.0 } ],
+            "routes": [ { "from": [2.35, 48.85], "to": [54.37, 24.45], "at": 2.2, "dur": 2 } ],
+            "legend": [ { "color": "accent", "text": "Pays clients du Rafale" } ] } },
+        { "id": "globe", "duration": 6, "transition": "cut",
+          "visual": { "type": "geo", "projection": "globe", "date": "3 déc 2021",
+            "camera": [ { "at": 0, "center": [0, 30], "zoom": 1 }, { "at": 3, "center": [50, 22], "zoom": 1.15 } ],
+            "regions": [ { "countries": ["France"] }, { "countries": ["UAE"], "at": 3 } ],
+            "labels": [ { "pos": [54.37, 24.45], "text": "Abou Dhabi", "at": 3.2, "accent": true, "pulse": true } ],
+            "ticks": [ { "label": "2015", "at": 0 }, { "label": "2016", "at": 1 }, { "label": "2021", "at": 2.5 }, { "label": "2025", "at": 4.5 } ] } },
+        { "id": "silhouettes", "duration": 5, "transition": "cut",
+          "visual": { "type": "silhouettes", "title": "Taille réelle, à la même échelle",
+            "items": [ { "model": "rafale", "year": "1986", "sub": "France" }, { "model": "eurofighter", "year": "1994", "sub": "4 pays" }, { "model": "f35", "year": "2006", "sub": "États-Unis" } ] } },
+        { "id": "grid", "duration": 5, "transition": "cut",
+          "visual": { "type": "iconGrid", "title": "Rafale en commande", "icon": "plane",
+            "groups": [ { "value": 165, "label": "export" }, { "value": 43, "label": "France", "color": "light" } ], "date": "Juillet 2026" } },
+        { "id": "frame", "duration": 4, "transition": "cut",
+          "visual": { "type": "frame", "inner": { "type": "image", "src": "assets/vertical.jpg" }, "aspect": 0.5625, "caption": "Vidéo amateur, Cachemire", "date": "Mai 2025" } },
+        { "id": "chap", "duration": 4, "transition": "dip", "visual": { "type": "chapter", "number": 5, "title": "Et l'Europe ?" },
+          "overlays": [ { "type": "date", "at": 0.5, "dur": 3, "text": "2018 → 2026" } ] }
+      ] }
+  ]
+}

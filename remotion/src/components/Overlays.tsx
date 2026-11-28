@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, Easing, interpolate, Sequence, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import type { Overlay } from "../types";
 import { useStyle } from "../Documentary";
-import { bodyFont, headingFont } from "../fonts";
+import { bodyFont, headingFont, isExplainer, monoFont } from "../fonts";
 
 const useInOut = (durationFrames: number, inF = 14, outF = 12) => {
   const frame = useCurrentFrame();
@@ -42,6 +42,13 @@ const Credit: React.FC<{ text: string; d: number }> = ({ text, d }) => {
 const DateTag: React.FC<{ text: string; d: number }> = ({ text, d }) => {
   const s = useStyle();
   const { vis, inP } = useInOut(d);
+  if (isExplainer(s))
+    return (
+      <div style={{ position: "absolute", left: 64, top: 52, display: "flex", alignItems: "center", gap: 16, opacity: vis, fontFamily: monoFont(), fontSize: 26, letterSpacing: 3, color: "#ECECEC", textTransform: "uppercase", textShadow: "0 2px 12px rgba(0,0,0,0.8)" }}>
+        <div style={{ width: 3, height: 30, background: s.accent }} />
+        {text}
+      </div>
+    );
   return (
     <div style={{ position: "absolute", left: 110, top: 90, opacity: vis, fontFamily: headingFont(s), fontWeight: 800, fontSize: 64, color: s.text, letterSpacing: 4, transform: `translateY(${(1 - inP) * -20}px)`, textShadow: "0 4px 24px rgba(0,0,0,0.7)" }}>
       {text}
