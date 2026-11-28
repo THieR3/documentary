@@ -59,8 +59,16 @@ Toujours en extraits courts, commentés et crédités à l'écran.
 | L'Espagne renonce au F-35 (2025) ; le Portugal hésite ; débat sur le coût en Suisse | sûr pour l'Espagne, en cours pour les autres | [Université de Navarre](https://www.unav.edu/en/web/global-affairs/spain-rules-out-buying-f-35-what-are-the-alternatives), [Army Recognition](https://www.armyrecognition.com/news/aerospace-news/2026/portugal-reconsiders-us-f-35-fighter-jets-against-european-alternatives-for-5-billion-f-16-replacement), [NPR](https://www.npr.org/2025/03/19/nx-s1-5330475/f35-fighter-nato-trump-gripen) |
 | Sortie de la France du projet d'avion européen (1985), 1er vol du Rafale A (4 juil. 1986) | sûr, connu | Dassault Aviation (historique) : ajouter le lien |
 | Échecs : Corée du Sud 2002, Singapour 2005, Maroc 2007, Suisse 2011 (Gripen, rejeté par référendum en 2014), Brésil 2013 | sûr, connu | ajouter 1 lien par pays |
-| Les États-Unis bloquent la vente du missile SCALP à l'Égypte (composant américain, règles ITAR, 2018) | **à revérifier** avant le tournage | La Tribune / Le Monde 2018 |
+| Les États-Unis bloquent la vente du missile SCALP à l'Égypte (composant américain, règles ITAR, 2018) | sûr (vérifié le 28/11/2026) | révélé par La Tribune (févr. 2018) ; [SLDinfo](https://sldinfo.com/2018/08/the-scalp-missile-for-egypt-the-itar-barrier/), [GlobalSecurity](https://www.globalsecurity.org/military/library/news/2018/02/mil-180224-sputnik01.htm) |
 | Choix du F-35 : Belgique 2018, Suisse et Finlande 2021, Allemagne 2022, Tchéquie 2024, Grèce 2024 | sûr, connu | ajouter les liens |
 
-**À revérifier juste avant la publication** : le statut du contrat indien de 114 avions, qui pourrait être signé fin 2026 ou début 2027.
+**À revérifier juste avant la publication** : le statut du contrat indien de 114 avions. Au 28/11/2026 il n'est **pas signé** ; New Delhi vise une signature avant le 31 mars 2027 ([FlyAJetFighter](https://www.flyajetfighter.com/why-india-has-still-not-signed-its-contract-for-114-french-rafales/), [Gulf News](https://gulfnews.com/world/asia/india/39b-deal-for-114-rafale-jets-nears-clearance-boosts-make-in-india-1.500438285)).
 Si c'est fait, mettre à jour le chapitre 4 et la conclusion.
+
+## Production (session du 28/11/2026)
+- Images : YouTube bloque les téléchargements depuis le cloud (« Sign in to confirm you're not a bot ») ; les recherches
+  d'origine sont gardées dans `sources.youtube.json`. Le film utilise 20 vidéos trouvées sur archive.org (`sources.json`).
+- Écartées : `sindoor_2025` (images entièrement générées par IA) et `croatia_2025` (avion invisible à l'image).
+- Pas de citation d'archive : les sources « parlées » sont des voix off de chaînes YouTube, pas des témoins. Son des sources coupé.
+- Musique : nappe générée par ffmpeg (`media/music/nappe.mp3`) ; déposer une vraie musique libre dans `inputs/music/` pour la remplacer.
+- Montage : `make_timeline.py` (structure, cartes, graphiques) + `shots.py` (plans choisis au dérush) → `timeline.json`.

@@ -88,7 +88,7 @@ Faits et sources : voir `brief.md`. Les passages marqués ⚠️ sont à revéri
 > En 2012, l'Inde sélectionne le Rafale pour cent vingt-six avions. Une victoire historique. Sauf que les négociations
 > s'enlisent pendant trois ans, et le contrat géant s'effondre.
 >
-> En 2015, plus de vingt-cinq ans après son premier vol, le Rafale n'a toujours pas un seul client étranger.
+> Début 2015, près de trente ans après son premier vol, le Rafale n'a toujours pas un seul client étranger.
 >
 > Et puis tout bascule, en quelques mois.
 
@@ -139,7 +139,7 @@ Faits et sources : voir `brief.md`. Les passages marqués ⚠️ sont à revéri
 > les États-Unis. Le Rafale, lui, contient très peu de composants américains. Washington ne peut donc pas bloquer sa vente,
 > ni décider de ce qu'un client a le droit d'en faire.
 >
-> ⚠️ La France a appris cette leçon à ses dépens : en 2018, un seul composant américain dans le missile de croisière SCALP
+> La France a appris cette leçon à ses dépens : en 2018, un seul composant américain dans le missile de croisière SCALP
 > a suffi aux États-Unis pour bloquer son exportation vers l'Égypte. Depuis, Paris cherche à éliminer ces dépendances.
 >
 > Les Émirats en ont fait l'expérience inverse. Pour leur vendre le F-35, Washington posait des conditions, notamment

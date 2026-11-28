@@ -16,6 +16,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 from pathlib import Path
 
@@ -146,8 +147,14 @@ def whisper(path: Path, model: str, lang: str | None) -> list[dict]:
     except ImportError:
         print("  faster-whisper not installed -> no transcript")
         return []
+    import numpy as np  # faster-whisper dependency
+
+    # decode with ffmpeg ourselves: some PyAV builds reject faster-whisper's av.open(..., metadata_errors=...)
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(path), "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         check=True, capture_output=True).stdout
+    audio = np.frombuffer(raw, dtype=np.float32)
     wm = WhisperModel(model, device="cpu", compute_type="int8")
-    segments, _ = wm.transcribe(str(path), language=lang, vad_filter=True)
+    segments, _ = wm.transcribe(audio, language=lang, vad_filter=True)
     return [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip()} for s in segments]
 
 
