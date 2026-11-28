@@ -25,9 +25,20 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import load_json, probe, project_dir, save_json  # noqa: E402
 
 
+def _trust_extra_ca(mod) -> None:
+    """edge-tts verifies TLS against certifi only. Behind a TLS-intercepting proxy (cloud sandbox), also trust the
+    CA bundle the environment declares (SSL_CERT_FILE / REQUESTS_CA_BUNDLE). Verification stays on."""
+    ca = os.environ.get("SSL_CERT_FILE") or os.environ.get("REQUESTS_CA_BUNDLE")
+    if not ca or not os.path.isfile(ca) or getattr(mod, "_docu_ca_loaded", False):
+        return
+    mod.communicate._SSL_CTX.load_verify_locations(cafile=ca)
+    mod._docu_ca_loaded = True
+
+
 async def edge_tts(text: str, voice: str, rate: str, pitch: str, out: Path) -> list[dict]:
     import edge_tts  # type: ignore
 
+    _trust_extra_ca(edge_tts)
     com = edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, boundary="WordBoundary")
     words = []
     with open(out, "wb") as fh:

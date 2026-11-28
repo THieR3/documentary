@@ -1,21 +1,28 @@
-import { loadFont as loadInter } from "@remotion/google-fonts/Inter";
-import { loadFont as loadPlayfair } from "@remotion/google-fonts/PlayfairDisplay";
-import { loadFont as loadOswald } from "@remotion/google-fonts/Oswald";
-import { loadFont as loadMono } from "@remotion/google-fonts/JetBrainsMono";
+import { continueRender, delayRender } from "remotion";
+import { localFonts } from "./fontfiles";
 import type { Style } from "./types";
 
-const inter = loadInter("normal", { weights: ["400", "600", "800"], subsets: ["latin", "latin-ext"] });
-const playfair = loadPlayfair("normal", { weights: ["600", "800"], subsets: ["latin", "latin-ext"] });
-const mono = loadMono("normal", { weights: ["400", "600", "800"], subsets: ["latin", "latin-ext"] });
-const oswald = loadOswald("normal", { weights: ["500", "700"], subsets: ["latin", "latin-ext"] });
+// Fonts are vendored in src/fontfiles (scripts/vendor-fonts.mjs) instead of fetched from Google Fonts at render time.
+if (typeof document !== "undefined") {
+  const handle = delayRender("Loading local fonts");
+  Promise.all(
+    localFonts.map((f) => {
+      const face = new FontFace(f.family, `url(${f.url}) format("woff2")`, { weight: f.weight, style: "normal", unicodeRange: f.unicodeRange });
+      (document.fonts as unknown as Set<FontFace>).add(face);
+      return face.load();
+    }),
+  )
+    .catch((e) => console.error("font load failed", e))
+    .finally(() => continueRender(handle));
+}
 
 export const fontFamilies = {
-  Inter: inter.fontFamily,
-  PlayfairDisplay: playfair.fontFamily,
-  Oswald: oswald.fontFamily,
+  Inter: "Inter",
+  PlayfairDisplay: "Playfair Display",
+  Oswald: "Oswald",
 };
 
 export const headingFont = (s: Style) => fontFamilies[s.headingFont] ?? fontFamilies.PlayfairDisplay;
 export const bodyFont = (_s: Style) => fontFamilies.Inter;
-export const monoFont = () => mono.fontFamily;
+export const monoFont = () => "JetBrains Mono";
 export const isExplainer = (s: Style) => s.theme === "explainer";

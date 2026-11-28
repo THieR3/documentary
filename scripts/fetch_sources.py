@@ -27,15 +27,24 @@ MAX_THUMBS = 96
 
 
 def download(src: dict, dest: Path, subs_dir: Path) -> None:
+    """Download with subtitles; if that fails (YouTube often answers 429 on subtitle requests, which aborts the
+    whole download), retry once without subtitles - the transcript then comes from faster-whisper."""
+    try:
+        _download(src, dest, subs_dir, subs=True)
+    except Exception as e:
+        print(f"  download with subtitles failed ({e.__class__.__name__}) -> retrying without subtitles")
+        _download(src, dest, subs_dir, subs=False)
+
+
+def _download(src: dict, dest: Path, subs_dir: Path, subs: bool) -> None:
     need("yt-dlp")
+    sub_args = ["--write-subs", "--write-auto-subs", "--sub-langs", src.get("subLangs", "fr.*,en.*"), "--convert-subs", "srt"]
     cmd = [
         "yt-dlp",
         "--no-playlist",
         "-S", "res:1080,vcodec:h264,acodec:m4a",
         "--merge-output-format", "mp4",
-        "--write-subs", "--write-auto-subs",
-        "--sub-langs", src.get("subLangs", "fr.*,en.*"),
-        "--convert-subs", "srt",
+        *(sub_args if subs else []),
         "-o", str(dest.with_suffix("")) + ".%(ext)s",
         "-P", f"subtitle:{subs_dir}",
         # record what was actually downloaded (essential for "ytsearch1:" candidates and for the credits)
