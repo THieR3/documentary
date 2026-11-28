@@ -18,6 +18,10 @@
       "headingFont": "PlayfairDisplay",
       "grain": 0.35,
       "vignette": 0.5
+    },
+    "music": {
+      "src": "music/theranos_theme_loop.mp3",
+      "volume": 0.22
     }
   },
   "chapters": [
