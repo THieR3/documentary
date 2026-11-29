@@ -39,7 +39,9 @@ export type Visual =
   | GeoVisual
   | { type: "silhouettes"; items: SilhouetteItem[]; title?: string; date?: string }
   | { type: "iconGrid"; groups: IconGroup[]; per?: number; icon?: "plane" | "square" | "person"; title?: string; unit?: string; fillSec?: number; date?: string }
-  | { type: "frame"; inner: Visual; aspect?: number; caption?: string; date?: string };
+  | { type: "frame"; inner: Visual; aspect?: number; caption?: string; date?: string }
+  // podcast-style studio set; presenter (matted footage) is composited between the wall and the table
+  | { type: "studio"; neon?: string; neonSub?: string; screen?: GeoVisual; presenter?: Visual; placeholder?: boolean };
 
 export type LonLat = [number, number];
 export type CameraKey = { at?: number; center: LonLat; zoom?: number };

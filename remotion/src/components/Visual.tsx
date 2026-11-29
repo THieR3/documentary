@@ -4,6 +4,7 @@ import type { Fit, Grade, Motion, Visual } from "../types";
 import { useStyle } from "../Documentary";
 import { bodyFont, headingFont, isExplainer, monoFont } from "../fonts";
 import { ExplainerBackdrop, FrameCard, GeoCard, IconGridCard, SilhouettesCard } from "./Explainer";
+import { StudioCard } from "./Studio";
 
 // ---------- camera motion (Ken Burns / drift) ----------
 const motionTransform = (motion: Motion | undefined, p: number, frame: number): string => {
@@ -318,6 +319,8 @@ export const VisualLayer: React.FC<{ visual: Visual; durationFrames: number }> =
       return <SilhouettesCard items={visual.items} title={visual.title} date={visual.date} />;
     case "iconGrid":
       return <IconGridCard groups={visual.groups} per={visual.per} icon={visual.icon} title={visual.title} unit={visual.unit} fillSec={visual.fillSec} date={visual.date} durationFrames={durationFrames} />;
+    case "studio":
+      return <StudioCard neon={visual.neon} neonSub={visual.neonSub} screen={visual.screen} presenter={visual.presenter} placeholder={visual.placeholder} durationFrames={durationFrames} />;
     case "frame":
       return <FrameCard inner={visual.inner} aspect={visual.aspect} caption={visual.caption} date={visual.date} durationFrames={durationFrames} />;
     default:

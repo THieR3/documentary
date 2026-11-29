@@ -90,6 +90,11 @@ class Builder:
             if not p.exists():
                 self.errors.append(f"{seg_id}: image not found media/{v['src']}")
             return {"type": "image", "src": v["src"], "motion": v.get("motion", "zoom-in"), "grade": v.get("grade", "none"), "fit": v.get("fit", "cover")}
+        if t == "studio":
+            res = {k: val for k, val in v.items() if k not in ("dur", "presenter")}
+            if v.get("presenter"):
+                res["presenter"] = self.resolve_visual(v["presenter"], seg_id, dur_sec, pre_roll_frames, track)
+            return res
         if t == "frame":
             inner = v.get("inner") or {}
             res = {"type": "frame", "inner": self.resolve_visual(inner, seg_id, dur_sec, pre_roll_frames, track), "caption": v.get("caption"), "date": v.get("date")}

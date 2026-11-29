@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "Démo studio podcast",
+    "fps": 30, "width": 1920, "height": 1080,
+    "captions": false,
+    "style": { "theme": "explainer", "accent": "#C8202F", "text": "#ECECEC", "headingFont": "Inter", "grain": 0.2, "vignette": 0.2 }
+  },
+  "chapters": [
+    { "title": "Studio",
+      "segments": [
+        { "id": "studio", "duration": 8,
+          "visual": { "type": "studio", "neon": "Géopolitique", "neonSub": "vue du ciel", "placeholder": true,
+            "screen": { "type": "geo", "date": "2026",
+              "camera": [ { "at": 0, "center": [40, 25], "zoom": 1.4 } ],
+              "regions": [ { "countries": ["France"] }, { "countries": ["Inde"], "at": 1 }, { "countries": ["Égypte"], "at": 2 },
+                           { "countries": ["Émirats arabes unis", "Qatar"], "at": 3 }, { "countries": ["Indonésie"], "at": 4 },
+                           { "countries": ["Grèce", "Croatie", "Serbie"], "at": 5 } ] } } }
+      ] }
+  ]
+}
